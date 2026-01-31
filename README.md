@@ -1,2 +1,49 @@
-# CrazyBounding-for-CrazyAnnotation
-A productivity-boosting auxiliary script for bounding-box data annotation tasks on the ZP CrazyAnnotation platform.
+<div align="center" dir="auto">
+
+<div class="markdown-heading" dir="auto"><h1 tabindex="-1" class="heading-element" dir="auto">狂拉-作业拉框辅助器</h1></svg></div><h3>Built for ZP CrazyAnnotation Platform</h3></div>
+
+### 这是一个用于ZP CrazyAnnotation平台的作业拉框数据标注增效辅助脚本
+
+---
+## 新特性
+
+[v3.2] 新增可拖拽悬浮控制面板，集成8个常用功能按钮，支持一键操作和精准定位。
+
+
+
+---
+[v3.0] 支持图片链接自动复制、智能输入到回复框，并提供完整的状态管理和错误拦截功能。
+
+[](https://example.com/demo-video)
+
+---
+
+使用 **`** 键（数字1左边的键）进行**一键复制并输入**。
+
+使用 **Ctrl + H** 打开**帮助面板**。
+
+---
+
+## 核心功能
+
+- 🎯 **智能匹配** - 自动识别页面中的图片和回复框
+- ⌨️ **快捷键操作** - `键一键完成复制+输入流程
+- 🎮 **面板控制** - 可视化按钮栏，支持拖拽和自定义
+- 🔄 **状态管理** - 支持重置、撤销、重新初始化
+- 🎨 **视觉反馈** - 高亮当前操作的图片和回复框
+- 🛡️ **错误拦截** - 自动拦截系统警告消息
+
+### 面板按钮功能
+
+| 按钮 | 功能 | 快捷键 |
+|------|------|--------|
+| Ctrl+R | 重置脚本状态 | Ctrl + R |
+| Ctrl+I | 重新初始化 | Ctrl + I |
+| Ctrl+Z | 撤销上一次操作 | Ctrl + Z |
+| · | 执行一次（同`键） | ` |
+| 1/2 | 处理指定图片 | 数字键 |
+| Shift+1/2 | 聚焦回复框 | Shift+数字 |
+
+*您可以通过**点击**上方的Gif图片或[**这里**](https://example.com/tutorial)观看详细教程视频。*
+
+### 祝您使用愉快！~🤗
